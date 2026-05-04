@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#93000a",
+                    "surface-tint": "#4ae183",
+                    "surface-dim": "#121414",
+                    "on-primary": "#003919",
+                    "surface-container-high": "#282a2b",
+                    "inverse-on-surface": "#2f3131",
+                    "tertiary": "#c3ceea",
+                    "primary-fixed": "#6bfe9c",
+                    "tertiary-container": "#a8b3ce",
+                    "on-tertiary-container": "#3a455c",
+                    "on-secondary-container": "#476f00",
+                    "surface-container-lowest": "#0c0f0f",
+                    "secondary": "#ffffff",
+                    "surface-container-highest": "#333535",
+                    "on-tertiary-fixed": "#101b30",
+                    "on-surface-variant": "#bbcbbb",
+                    "inverse-surface": "#e2e2e2",
+                    "outline": "#869486",
+                    "background": "#121414",
+                    "surface": "#121414",
+                    "error": "#ffb4ab",
+                    "outline-variant": "#3d4a3e",
+                    "secondary-fixed-dim": "#90db00",
+                    "on-error": "#690005",
+                    "primary-container": "#2ecc71",
+                    "on-secondary-fixed-variant": "#314f00",
+                    "secondary-container": "#a5fa00",
+                    "surface-variant": "#333535",
+                    "tertiary-fixed": "#d7e2ff",
+                    "surface-container": "#1e2020",
+                    "primary": "#54e98a",
+                    "surface-container-low": "#1a1c1c",
+                    "on-surface": "#e2e2e2",
+                    "on-primary-container": "#005027",
+                    "tertiary-fixed-dim": "#bbc6e2",
+                    "on-tertiary": "#263046",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#3c475d",
+                    "on-primary-fixed-variant": "#005228",
+                    "on-background": "#e2e2e2",
+                    "on-secondary-fixed": "#112000",
+                    "surface-bright": "#37393a",
+                    "on-secondary": "#203600",
+                    "primary-fixed-dim": "#4ae183",
+                    "inverse-primary": "#006d37",
+                    "on-primary-fixed": "#00210c",
+                    "secondary-fixed": "#a5fa00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "base": "4px",
+                    "gutter": "20px",
+                    "xs": "8px",
+                    "sm": "16px",
+                    "lg": "40px",
+                    "xl": "64px",
+                    "md": "24px"
+            },
+            "fontFamily": {
+                    "stats-number": ["Lexend"],
+                    "headline-xl": ["Lexend"],
+                    "label-bold": ["Lexend"],
+                    "headline-md": ["Lexend"],
+                    "body-md": ["Lexend"],
+                    "display-lg": ["Lexend"],
+                    "body-lg": ["Lexend"]
+            },
+            "fontSize": {
+                    "stats-number": ["32px", {"lineHeight": "1", "fontWeight": "800"}],
+                    "headline-xl": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #121414; color: #e2e2e2; }
+        .stadium-pattern {
+            background-image: radial-gradient(#2c3e50 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+        }
+        .diagonal-accent {
+            clip-path: polygon(0 0, 100% 0, 85% 100%, 0% 100%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#1B263B] dark:bg-[#1B263B] border-b-2 border-[#2C3E50]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#2ECC71] text-2xl" data-icon="sports_soccer">sports_soccer</span>
+<span class="font-['Lexend'] uppercase tracking-tighter text-2xl font-black italic text-[#2ECC71] dark:text-[#2ECC71]">FOOTBALL PRO</span>
+</div>
+<div class="hidden md:flex items-center gap-8 font-['Lexend'] uppercase tracking-tighter">
+<a class="text-[#2ECC71] border-b-2 border-[#2ECC71] transition-colors" href="./index.html">Главная</a>
+<a class="text-slate-300 hover:text-[#2ECC71] transition-colors" href="./in4.html">Игроки</a>
+<a class="text-slate-300 hover:text-[#2ECC71] transition-colors" href="#">Лиги</a>
+<a class="text-slate-300 hover:text-[#2ECC71] transition-colors" href="./in2.html">История</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-slate-300 hover:text-[#2ECC71] active:scale-95 duration-150 transition-all">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-[#2ECC71] active:scale-95 duration-150 transition-all">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<!-- NavigationDrawer (Sidebar) -->
+<aside class="fixed left-0 top-16 h-[calc(100vh-64px)] z-40 hidden lg:flex flex-col bg-[#1B263B] w-64 border-r-2 border-[#2C3E50] font-['Lexend'] font-bold uppercase">
+<div class="p-6 text-xl font-black text-[#2ECC71]">МЕНЮ</div>
+<nav class="flex flex-col flex-grow">
+<a class="flex items-center gap-4 px-6 py-4 bg-[#253147] text-[#2ECC71] border-l-4 border-[#2ECC71] transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span>Главная</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:bg-[#253147] hover:text-white transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span>Игроки</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:bg-[#253147] hover:text-white transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="emoji_events">emoji_events</span>
+<span>Лиги</span>
+</a>
+<a class="flex items-center gap-4 px-6 py-4 text-slate-400 hover:bg-[#253147] hover:text-white transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span>История</span>
+</a>
+</nav>
+</aside>
+<main class="lg:ml-64 pt-16 stadium-pattern min-h-screen">
+<!-- Hero Section -->
+<section class="relative h-[707px] w-full overflow-hidden flex items-end">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale-[0.3] brightness-50" data-alt="A cinematic, low-angle shot of a professional soccer stadium at night under brilliant floodlights. A professional player in a sharp neon green and navy kit is captured mid-sprint, kicking a ball with intense energy. The atmosphere is filled with mist and high-octane stadium lights, creating a moody, high-contrast visual with deep blue shadows and vibrant electric green accents. The style is athletic, professional, and dynamic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjrXgntagIgeLAvwRXXjCh4hmwtz592zNN39Xr47bqwfNB0tIKa1tt8ebMDmBKWkQDIKEECKjG4fBrqkDbnInafCTkzjER8EYMkBi4VhlSyQ-j8RuZy9SYQfdWQOyMaD8rcYZ4otBLQEi7_1eau4YjHhVlATTHte29ACFT9_P9z7JYwQ8WbB6jQCLdML-d8MQ74uu3Uh5Qsdm9mDshyl8I4NGHVWp6RXkdvnNXMLpEUIDVOeTcXgsivkRdhehwi96B61RAESpWqNNJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#121414] via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 p-12 lg:p-24 max-w-4xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-[#2ECC71] text-[#1B263B] font-['Lexend'] font-extrabold uppercase text-xs mb-6 diagonal-accent">
+<span class="w-2 h-2 rounded-full bg-[#1B263B] animate-pulse"></span> Прямой эфир
+                </div>
+<h1 class="font-display-lg text-display-lg text-white mb-6 leading-none">ДОМИНИРУЙ<br/><span class="text-[#2ECC71]">НА ПОЛЕ</span></h1>
+<p class="font-body-lg text-body-lg text-slate-300 mb-8 max-w-2xl">Эксклюзивная аналитика, статистика игроков в реальном времени и последние трансферные новости топовых лиг Европы.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-[#2ECC71] text-[#1B263B] font-label-bold text-label-bold px-8 py-4 uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all">Смотреть обзоры</button>
+<button class="border-2 border-white text-white font-label-bold text-label-bold px-8 py-4 uppercase tracking-widest hover:bg-white hover:text-[#1B263B] active:scale-95 transition-all">Статистика</button>
+</div>
+</div>
+</section>
+<!-- Match of the Day Section -->
+<section class="p-6 md:p-12 -mt-20 relative z-20">
+<div class="bg-[#253147] border-2 border-[#2C3E50] p-8 flex flex-col md:flex-row items-center justify-between gap-8 max-w-6xl mx-auto">
+<div class="flex-1 flex flex-col items-center gap-4 text-center">
+<div class="w-24 h-24 bg-[#1B263B] p-4 border border-[#2C3E50] rounded-lg flex items-center justify-center">
+<img class="w-full h-full object-contain" data-alt="A professional football club crest logo featuring a stylized eagle and geometric shapes. The logo is rendered in a modern, high-contrast minimal style with navy blue and silver colors, presented on a dark textured background that resembles athletic apparel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD26yttdK1qhqpTZoTDISQpwCwf0zALBQw6kcewok-_YNMIIGH-Pbj3sVJ_0WAgNrCyNqgwZpIOCZimsdhTB34CqI0Ku47uIvOMKWLhT4F02jvbEoiI1KZqAVAW9QurAfuAKTnPpblf1lUk0zdBmwH2SykjDTcNAI2SPsia3M7lYQFVWFd27xCq9Ph_XBcHH8pKqC-r4qohkZDnOKrvxRybJjODtIbMhzRtNZWCv2l2wUglKj_qw1sSt2RV_R-bw7nTYuVIA6NA4CK_"/>
+</div>
+<span class="font-headline-md text-headline-md text-white uppercase">Манчестер Сити</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="text-slate-400 font-label-bold text-label-bold uppercase mb-2">Матч дня • 21:45 МСК</div>
+<div class="flex items-center gap-6">
+<span class="font-stats-number text-stats-number text-[#2ECC71]">3</span>
+<span class="text-white text-4xl font-black">:</span>
+<span class="font-stats-number text-stats-number text-[#2ECC71]">2</span>
+</div>
+<div class="bg-primary-container text-on-primary-container px-4 py-1 text-xs font-black uppercase tracking-tighter">78' Минута</div>
+</div>
+<div class="flex-1 flex flex-col items-center gap-4 text-center">
+<div class="w-24 h-24 bg-[#1B263B] p-4 border border-[#2C3E50] rounded-lg flex items-center justify-center">
+<img class="w-full h-full object-contain" data-alt="A professional football club crest logo featuring a classic shield shape with a lion and bold vertical stripes. The design is sleek and professional, utilizing bright red and gold tones on a dark, sophisticated metallic surface that reflects the atmosphere of a major sports competition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9zJ3grD9-ltmvYw5pWkyiap3pfG2kxefKpcK9UAYcgvuQ9GtQWVEoK-vyBXBf7S97DU5LoOUSODXYPIN29jUqHNH0GJeaVvcDjZKOczttXCvdc-Fw0R5MElazk1V8WTF4az1j3IBYgECh_ozlyhaa0vyM8RbgsMBNyvcOoLz7iavJJotfrE-K7UeQt-aPnlQT2CgL5rrSs0tNx7tJ63udSVtPoP7FsVz3wTNX-soWcgIxhml9GZmN23uieUDuno2CSqF9fz9Ju7ff"/>
+</div>
+<span class="font-headline-md text-headline-md text-white uppercase">Реал Мадрид</span>
+</div>
+</div>
+</section>
+<!-- News Bento Grid -->
+<section class="px-6 md:px-12 py-12 max-w-container-max mx-auto">
+<h2 class="font-headline-xl text-headline-xl text-white mb-10 flex items-center gap-4 uppercase">
+<span class="w-12 h-1 bg-[#2ECC71]"></span> Последние новости
+            </h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<!-- Main News Item -->
+<div class="md:col-span-7 relative group overflow-hidden border-2 border-[#2C3E50] cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A high-action photograph of a football stadium during a goal celebration. Bright electric green strobe lights pierce through a thick atmosphere of celebratory smoke. The fans in the background are blurred but their energy is palpable, creating a dynamic sense of victory and professional sport intensity with a focus on deep blue and vivid green lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJtiEfzrq500ApWC_CxT9xGxoOtXKe1lYC6bGDYclaudZhKWRIScwkwdeLRc8nVUkDttm2gj1gNMaxyQ3k5ltiDSWoXqsKb3Gs8dR-GE2dkhTzWi6iLxeISVhVNMbJtBIMcOYx6hmMFpoN38pncDhjHsvJuFdGi4xpoVUfjJ22URIhfVbBQtR2fjaqBhNP7JJIXI9BXYRhIxZndmFYL60s0jKMXqQCYM22PO1dhUNCwDNT-LNhL4QMwz62CAaGgjncvSLwJca_r2aN"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B263B] via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<span class="bg-[#2ECC71] text-[#1B263B] px-3 py-1 font-black text-xs uppercase mb-4 inline-block">Трансферы</span>
+<h3 class="font-headline-md text-headline-md text-white group-hover:text-[#2ECC71] transition-colors">Килиан Мбаппе официально представлен в качестве нового капитана</h3>
+</div>
+</div>
+<!-- Sidebar News -->
+<div class="md:col-span-5 flex flex-col gap-6">
+<div class="flex-1 relative group overflow-hidden border-2 border-[#2C3E50] cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Detailed close-up of a professional football player's boots on perfectly manicured stadium grass. The boots are bright neon green with metallic studs, catching the overhead stadium lights. The grass is vibrant green, contrasting sharply with the deep blue shadows of the stadium's edge, highlighting the premium quality of professional athletic equipment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJqhb8BTTecIn_x_ADa--Fckw9U74mnuRd0MSEZJGnrS2nO4X4VED3w_h_Vz0D2YeUpmCqHjRCpXceAOP0VBhiCwRgWLXgleEjPO44g31aaT4suVqzP4N_tQB9w7tpC0jPFbqRCfuWueSY65CLlw6J8psN5zi1Svcqkq6Agr8zj4DTanddWSfKfyTjHRqU53TmMAp1xmz9fss3x04aw3wNjwj_a__Caf1SSEI6mPyXAaVBfVjqtbkH9IhuAY4ZZWn8a1-ffdjmWzmr"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B263B] via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="text-[#2ECC71] font-black text-xs uppercase mb-2 inline-block">Лига Чемпионов</span>
+<h3 class="font-label-bold text-label-bold text-white leading-tight uppercase">Результаты жеребьевки четвертьфиналов</h3>
+</div>
+</div>
+<div class="flex-1 relative group overflow-hidden border-2 border-[#2C3E50] cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A wide angle view of an ultra-modern football training facility at dusk. The architecture features sharp diagonal lines and neon green LED lighting. Players are visible as silhouettes practicing on a high-tech artificial turf pitch, conveying a mood of advanced preparation and professional athletic excellence in a dark navy and green color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpjNu6CTsUMrHUMPcK0ng_iB59sEwS_4ePANJH36iD-q33YtDD7tG105EuHzXt3J2P6yPhwkpyRFskWgULERtXKLrt9rwDWVHgSgqvvI5LFnQp2jZjthoo63BdMmhJqyd3jGuzixlZf0kneSrgOB7q7Gmu9PHxpXwo5j0xrv_EWOW_AgTVJkLZ5Ib9uFsy3KhRYU85o8XHCkfoksbZrf6gckAQRassAkRrkpwwWAXwBc4IrE1YFzYC1FXwVlzDQ_hrlhXBAuMenR0W"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B263B] via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 left-0 p-6">
+<span class="text-[#2ECC71] font-black text-xs uppercase mb-2 inline-block">Аналитика</span>
+<h3 class="font-label-bold text-label-bold text-white leading-tight uppercase">Как изменилась тактика Гвардиолы в новом сезоне</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Categories Section -->
+<section class="py-24 bg-[#1B263B] border-y-2 border-[#2C3E50]">
+<div class="px-6 md:px-12 max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Players Category -->
+<div class="relative h-[400px] overflow-hidden border-2 border-[#2C3E50] group cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="A dramatic portrait of a top-tier football athlete sitting in a locker room, focusing on his intensity and muscle definition. The lighting is harsh and directional, creating deep shadows and bright highlights that emphasize the professional grit. The color scheme is dominated by navy blue textures and electric green accents on the locker room branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAgj__cuffNMwW-kii-cpruddZmoKV74Lf-x0mJ84HifKytvnenp9vgZnD_-kfim_8SGI47lEVT_dG5_Mzaji7-ZQ7a7qhXm-uKlA4mzOCpTCIknlA9blXuLDzN8WbQ-PuV8TYlYS1h72VEOTTmCWf7dFpUV-FEHZ_d8W0T-fiSmWedXlFpYmboVMd0NCiwWYKeCxPOj5KZCjobe9tl_is7Omj7yctbL3q8-PGO2H_-smqgIJdum97jhjtenGYvg_sSZfpCLHzwdmi"/>
+<div class="absolute inset-0 bg-[#1B263B]/60 group-hover:bg-[#1B263B]/20 transition-all"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center p-8 border-4 border-transparent group-hover:border-[#2ECC71]/30 transition-all">
+<h3 class="font-display-lg text-headline-xl text-white uppercase tracking-tighter mb-4">Игроки</h3>
+<button class="bg-transparent border-2 border-[#2ECC71] text-[#2ECC71] px-6 py-2 font-label-bold uppercase tracking-widest hover:bg-[#2ECC71] hover:text-[#1B263B] transition-all">Весь список</button>
+</div>
+</div>
+<!-- Leagues Category -->
+<div class="relative h-[400px] overflow-hidden border-2 border-[#2C3E50] group cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="A grand cinematic view of a major European stadium during an opening ceremony. Thousands of flashlights are glowing in the stands, creating a sea of stars. In the center of the pitch, large silk banners representing major leagues are being unfurled. The scene is illuminated by cool blue stadium lights and sharp neon green lasers, showcasing the scale of world-class football." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlgdF9GA-bZAr-DEjUc9kAFtwfbYGWWzuGAX0CXLDdBQYSl2ndJEXXXvmVTfptbBK8NSHjwsEMOb-PYzjMGa3bx5rnftFE7S4AfgBvFoQtdG7D-wwIYtf2MrPSRjTbdSPCi4NkmDZmFk0PoHOfLXKR-mqKhS_BC4xvgqNwntQ1YdnPe69BlbSZjsOdlgnm6RvADdOw_9aFrvVy6x3MbbGruoMzhdAL7HNDZtJed4sVXmkUtOc6vId-H3PxJQjh_LT5eSH_285By7Fg"/>
+<div class="absolute inset-0 bg-[#1B263B]/60 group-hover:bg-[#1B263B]/20 transition-all"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center p-8 border-4 border-transparent group-hover:border-[#2ECC71]/30 transition-all">
+<h3 class="font-display-lg text-headline-xl text-white uppercase tracking-tighter mb-4">Лиги</h3>
+<button class="bg-transparent border-2 border-[#2ECC71] text-[#2ECC71] px-6 py-2 font-label-bold uppercase tracking-widest hover:bg-[#2ECC71] hover:text-[#1B263B] transition-all">Обзор турниров</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Bar -->
+<section class="bg-[#2ECC71] py-8">
+<div class="px-6 md:px-12 max-w-container-max mx-auto flex flex-wrap justify-around items-center gap-8">
+<div class="text-center">
+<div class="font-stats-number text-stats-number text-[#1B263B]">450+</div>
+<div class="text-[#1B263B] font-label-bold text-xs uppercase font-black">Клубов</div>
+</div>
+<div class="text-center">
+<div class="font-stats-number text-stats-number text-[#1B263B]">12k+</div>
+<div class="text-[#1B263B] font-label-bold text-xs uppercase font-black">Игроков</div>
+</div>
+<div class="text-center">
+<div class="font-stats-number text-stats-number text-[#1B263B]">85</div>
+<div class="text-[#1B263B] font-label-bold text-xs uppercase font-black">Турниров</div>
+</div>
+<div class="text-center">
+<div class="font-stats-number text-stats-number text-[#1B263B]">LIVE</div>
+<div class="text-[#1B263B] font-label-bold text-xs uppercase font-black">Аналитика</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="lg:ml-64 bg-[#1B263B] border-t-2 border-[#2C3E50] w-full py-8 px-6 flex flex-col items-center gap-4 mt-auto">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-[#2ECC71] text-lg" data-icon="sports_soccer">sports_soccer</span>
+<span class="font-['Lexend'] text-lg font-bold text-[#2ECC71] uppercase tracking-tighter italic">FOOTBALL PRO</span>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-8">
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-all opacity-80 hover:opacity-100" href="#">О нас</a>
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-all opacity-80 hover:opacity-100" href="#">Контакты</a>
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-all opacity-80 hover:opacity-100" href="#">Конфиденциальность</a>
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-all opacity-80 hover:opacity-100" href="#">Реклама</a>
+</div>
+<div class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 text-center">
+            © 2026 FOOTBALL PRO. ВСЕ ПРАВА ЗАЩИЩЕНЫ.
+        </div>
+</footer>
+<!-- FAB for quick match score (Bottom right) -->
+<button class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#2ECC71] text-[#1B263B] rounded-full flex items-center justify-center shadow-lg hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined font-variation-settings: 'FILL' 1;" data-icon="sports_score" style="font-variation-settings: 'FILL' 1;">sports_score</span>
+</button>
+</body></html>

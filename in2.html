@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FOOTBALL PRO - История и Рекорды</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#93000a",
+                    "surface-tint": "#4ae183",
+                    "surface-dim": "#121414",
+                    "on-primary": "#003919",
+                    "surface-container-high": "#282a2b",
+                    "inverse-on-surface": "#2f3131",
+                    "tertiary": "#c3ceea",
+                    "primary-fixed": "#6bfe9c",
+                    "tertiary-container": "#a8b3ce",
+                    "on-tertiary-container": "#3a455c",
+                    "on-secondary-container": "#476f00",
+                    "surface-container-lowest": "#0c0f0f",
+                    "secondary": "#ffffff",
+                    "surface-container-highest": "#333535",
+                    "on-tertiary-fixed": "#101b30",
+                    "on-surface-variant": "#bbcbbb",
+                    "inverse-surface": "#e2e2e2",
+                    "outline": "#869486",
+                    "background": "#121414",
+                    "surface": "#121414",
+                    "error": "#ffb4ab",
+                    "outline-variant": "#3d4a3e",
+                    "secondary-fixed-dim": "#90db00",
+                    "on-error": "#690005",
+                    "primary-container": "#2ecc71",
+                    "on-secondary-fixed-variant": "#314f00",
+                    "secondary-container": "#a5fa00",
+                    "surface-variant": "#333535",
+                    "tertiary-fixed": "#d7e2ff",
+                    "surface-container": "#1e2020",
+                    "primary": "#54e98a",
+                    "surface-container-low": "#1a1c1c",
+                    "on-surface": "#e2e2e2",
+                    "on-primary-container": "#005027",
+                    "tertiary-fixed-dim": "#bbc6e2",
+                    "on-tertiary": "#263046",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#3c475d",
+                    "on-primary-fixed-variant": "#005228",
+                    "on-background": "#e2e2e2",
+                    "on-secondary-fixed": "#112000",
+                    "surface-bright": "#37393a",
+                    "on-secondary": "#203600",
+                    "primary-fixed-dim": "#4ae183",
+                    "inverse-primary": "#006d37",
+                    "on-primary-fixed": "#00210c",
+                    "secondary-fixed": "#a5fa00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "base": "4px",
+                    "gutter": "20px",
+                    "xs": "8px",
+                    "sm": "16px",
+                    "lg": "40px",
+                    "xl": "64px",
+                    "md": "24px"
+            },
+            "fontFamily": {
+                    "stats-number": ["Lexend"],
+                    "headline-xl": ["Lexend"],
+                    "label-bold": ["Lexend"],
+                    "headline-md": ["Lexend"],
+                    "body-md": ["Lexend"],
+                    "display-lg": ["Lexend"],
+                    "body-lg": ["Lexend"]
+            },
+            "fontSize": {
+                    "stats-number": ["32px", {"lineHeight": "1", "fontWeight": "800"}],
+                    "headline-xl": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .diagonal-pattern {
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(46, 204, 113, 0.05) 10px, rgba(46, 204, 113, 0.05) 11px);
+        }
+        .retro-mask {
+            filter: grayscale(1) contrast(1.2) brightness(0.9);
+            mix-blend-mode: luminosity;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#1B263B] text-on-background font-body-md diagonal-pattern min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#1B263B] dark:bg-[#1B263B] border-b-2 border-[#2C3E50] flat no shadows">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#2ECC71]" data-icon="sports_soccer">sports_soccer</span>
+<h1 class="font-['Lexend'] uppercase tracking-tighter text-2xl font-black italic text-[#2ECC71] dark:text-[#2ECC71]">FOOTBALL PRO</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8">
+<a class="font-['Lexend'] uppercase tracking-tighter text-slate-300 hover:text-[#2ECC71] transition-colors" href="./index.html">Главная</a>
+<a class="font-['Lexend'] uppercase tracking-tighter text-slate-300 hover:text-[#2ECC71] transition-colors" href="./in4.html">Игроки</a>
+<a class="font-['Lexend'] uppercase tracking-tighter text-slate-300 hover:text-[#2ECC71] transition-colors" href="./in3.html">Лиги</a>
+<a class="font-['Lexend'] uppercase tracking-tighter text-[#2ECC71] border-b-2 border-[#2ECC71]" href="#">История</a>
+</nav>
+<span class="material-symbols-outlined text-[#2ECC71] cursor-pointer active:scale-95 duration-150" data-icon="account_circle">account_circle</span>
+</div>
+</header>
+<!-- NavigationDrawer (Sidebar) -->
+<aside class="fixed left-0 top-16 h-[calc(100vh-64px)] z-40 bg-[#1B263B] h-full w-64 border-r-2 border-[#2C3E50] flat transition-all duration-200 hidden lg:block">
+<div class="p-6">
+<h2 class="text-xl font-black text-[#2ECC71] font-['Lexend'] font-bold uppercase mb-8">МЕНЮ</h2>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 px-4 py-3 text-slate-400 font-['Lexend'] font-bold uppercase hover:bg-[#253147] hover:text-white transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span>Главная</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-400 font-['Lexend'] font-bold uppercase hover:bg-[#253147] hover:text-white transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span>Игроки</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-slate-400 font-['Lexend'] font-bold uppercase hover:bg-[#253147] hover:text-white transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="emoji_events">emoji_events</span>
+<span>Лиги</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 bg-[#253147] text-[#2ECC71] border-l-4 border-[#2ECC71] font-['Lexend'] font-bold uppercase transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span>История</span>
+</a>
+</nav>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-64 pt-24 pb-16 px-6 md:px-12 flex-grow">
+<div class="max-w-container-max mx-auto">
+<!-- Hero Header -->
+<section class="mb-16">
+<div class="flex items-baseline gap-4 mb-2">
+<span class="h-1 w-12 bg-primary-container"></span>
+<h2 class="font-headline-xl text-headline-xl text-secondary uppercase italic">История и Рекорды</h2>
+</div>
+<p class="text-on-surface-variant max-w-2xl text-body-lg font-body-lg">Хроника великих побед, легендарных стадионов и атлетов, которые превратили игру в искусство. Путешествие сквозь века футбольной славы.</p>
+</section>
+<!-- Legends Bento Grid -->
+<section class="mb-20">
+<h3 class="font-headline-md text-headline-md text-[#2ECC71] uppercase mb-8 border-l-4 border-[#2ECC71] pl-4">Золотой Пантеон</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Pele -->
+<div class="group relative overflow-hidden bg-[#253147] border-2 border-[#2C3E50] h-[500px]">
+<img alt="Pele" class="absolute inset-0 w-full h-full object-cover retro-mask group-hover:scale-105 transition-transform duration-700" data-alt="A vintage black and white high-contrast portrait of the legendary footballer Pelé in his prime, celebrating a goal with intense emotion. The background is a dark, atmospheric stadium with a spotlight effect. The visual style is grainy and historical, integrated into a modern deep blue UI frame with sharp emerald green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV4gfbA2Iymm1mGcgLJ8HnOMUnl2vwL5HAjefr_QOhQXpf7R-LrWOOWbqjaIv6c5-hDvimCuOAkAgheBWnVelNUWKZzAVtufOVQYw3nTE6Pt-H39oQWdv4moLyRUtzidx7eraYKQvfayigJougH0URYsnllNOYknRBxJm_xK8oweS-1rBMLXVYDqwEvXUgpIpGkGiwkJpch_dWYNTxR31omAlGGuZfHo7HshyJb6haVPu0TmMorWZLq_gN1lLHRuaPI7L9MzBEZEa3"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B263B] via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<span class="bg-primary-container text-on-primary-container text-label-bold font-label-bold px-3 py-1 mb-2 inline-block">КОРОЛЬ</span>
+<h4 class="text-stats-number font-stats-number text-white uppercase italic">ПЕЛЕ</h4>
+<p class="text-on-surface-variant text-sm mt-2 font-body-md opacity-0 group-hover:opacity-100 transition-opacity duration-300">Трехкратный чемпион мира, забивший более 1000 голов за карьеру.</p>
+</div>
+</div>
+<!-- Yashin -->
+<div class="group relative overflow-hidden bg-[#253147] border-2 border-[#2C3E50] h-[500px]">
+<img alt="Yashin" class="absolute inset-0 w-full h-full object-cover retro-mask group-hover:scale-105 transition-transform duration-700" data-alt="A classic black and white action shot of Lev Yashin, the Black Spider, making an incredible diving save. He is wearing his iconic all-black uniform. The lighting is dramatic, capturing the dirt and intensity of a mid-20th-century match. The image is styled with high contrast to match a professional sports media aesthetic with deep blue and grass green highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGDiOs38QAPXN5ivYIi_YR3yBt6i5mpFE5Hnu9R0NIlooVrZZ-tMjwnQv734PmgpKUeGsytKn_a3UmUFyc8SeJy851LBDbJuYm-s1em82qOi16vvA2AeIrJF3KX14ICarUiMEKPMLb8H6tQBIdEICXQSk5r8hwGEgdA7q1w8c5bYaSkMXpdKN5lPKUn2cFguVFyvWiXL8fbB9SXV1f-xrkhXZt5i3rFk2KOFV24PS1Fb2V1vbhAKzVp_OY_wHyHvfaDntfkUj5ehJG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B263B] via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<span class="bg-primary-container text-on-primary-container text-label-bold font-label-bold px-3 py-1 mb-2 inline-block">ЧЕРНАЯ ПАНТЕРА</span>
+<h4 class="text-stats-number font-stats-number text-white uppercase italic">ЛЕВ ЯШИН</h4>
+<p class="text-on-surface-variant text-sm mt-2 font-body-md opacity-0 group-hover:opacity-100 transition-opacity duration-300">Единственный вратарь в истории, получивший «Золотой мяч».</p>
+</div>
+</div>
+<!-- Maradona -->
+<div class="group relative overflow-hidden bg-[#253147] border-2 border-[#2C3E50] h-[500px]">
+<img alt="Maradona" class="absolute inset-0 w-full h-full object-cover retro-mask group-hover:scale-105 transition-transform duration-700" data-alt="A gritty, black and white archival photograph of Diego Maradona dribbling through defenders, showcasing his agility and ball control. The atmosphere is electric and historical. The image uses sharp shadows and bright highlights to create a sense of movement and speed, set against a modern dark blue background with vibrant green neon-style borders." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCut-TUonuaEfpA6kd4SWEAZOafVe00IUKg2OMnYp-03ZwGmorzd3LQbdpBBsvjYi7XhVwdPGujAS5lSoCm0m--bmihHdHCkEvF5knoCtoa-e-zXh_weHVDpwEDn_0eQhfVrWhCbMgjQ_lTwStpDh33RPuwvYhDTTL4AVn_wyrBjcMHw5BhG3v8IV14hgVWSaXhni5M3MRFD2x9BdRJcB7Jg_O1inm03cQ4q7WxhXIh0fwF0NnbAp-tL8zfSB4hJS0Q5Oxve4vWSg43"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B263B] via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<span class="bg-primary-container text-on-primary-container text-label-bold font-label-bold px-3 py-1 mb-2 inline-block">BOCKE</span>
+<h4 class="text-stats-number font-stats-number text-white uppercase italic">МАРАДОНА</h4>
+<p class="text-on-surface-variant text-sm mt-2 font-body-md opacity-0 group-hover:opacity-100 transition-opacity duration-300">Гений футбола, автор «Гола столетия» и лидер сборной Аргентины.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline Section -->
+<section class="mb-20">
+<h3 class="font-headline-md text-headline-md text-[#2ECC71] uppercase mb-12 border-l-4 border-[#2ECC71] pl-4">Таймлайн Турниров</h3>
+<div class="relative space-y-12">
+<!-- Line -->
+<div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-1 bg-[#2C3E50] transform -translate-x-1/2"></div>
+<!-- Item 1 -->
+<div class="relative flex flex-col md:flex-row items-center">
+<div class="md:w-1/2 md:pr-12 text-left md:text-right">
+<div class="bg-[#253147] p-6 border-2 border-[#2C3E50] relative">
+<span class="text-stats-number font-stats-number text-[#2ECC71] mb-2 block">1930</span>
+<h5 class="text-headline-md font-headline-md text-white uppercase mb-2">Первый Чемпионат Мира</h5>
+<p class="text-on-surface-variant text-body-md font-body-md">Уругвай принимает первый в истории мундиаль, становясь его первым победителем.</p>
+</div>
+</div>
+<div class="absolute left-4 md:left-1/2 w-4 h-4 bg-[#2ECC71] rounded-full transform -translate-x-1/2 border-4 border-[#1B263B] z-10"></div>
+<div class="md:w-1/2 hidden md:block"></div>
+</div>
+<!-- Item 2 -->
+<div class="relative flex flex-col md:flex-row items-center">
+<div class="md:w-1/2 hidden md:block"></div>
+<div class="absolute left-4 md:left-1/2 w-4 h-4 bg-[#2ECC71] rounded-full transform -translate-x-1/2 border-4 border-[#1B263B] z-10"></div>
+<div class="md:w-1/2 md:pl-12 text-left">
+<div class="bg-[#253147] p-6 border-2 border-[#2C3E50]">
+<span class="text-stats-number font-stats-number text-[#2ECC71] mb-2 block">1955</span>
+<h5 class="text-headline-md font-headline-md text-white uppercase mb-2">Кубок Европейских Чемпионов</h5>
+<p class="text-on-surface-variant text-body-md font-body-md">Рождение самого престижного клубного турнира мира, ныне известного как Лига Чемпионов.</p>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="relative flex flex-col md:flex-row items-center">
+<div class="md:w-1/2 md:pr-12 text-left md:text-right">
+<div class="bg-[#253147] p-6 border-2 border-[#2C3E50]">
+<span class="text-stats-number font-stats-number text-[#2ECC71] mb-2 block">1960</span>
+<h5 class="text-headline-md font-headline-md text-white uppercase mb-2">Первый Чемпионат Европы</h5>
+<p class="text-on-surface-variant text-body-md font-body-md">Сборная СССР выигрывает первый трофей в Париже, закладывая традицию континентальных битв.</p>
+</div>
+</div>
+<div class="absolute left-4 md:left-1/2 w-4 h-4 bg-[#2ECC71] rounded-full transform -translate-x-1/2 border-4 border-[#1B263B] z-10"></div>
+<div class="md:w-1/2 hidden md:block"></div>
+</div>
+</div>
+</section>
+<!-- Legendary Stadiums -->
+<section>
+<h3 class="font-headline-md text-headline-md text-[#2ECC71] uppercase mb-8 border-l-4 border-[#2ECC71] pl-4">Храмы Футбола</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="relative group h-[400px] border-2 border-[#2C3E50] overflow-hidden">
+<img alt="Maracana" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="A wide-angle majestic shot of the legendary Maracanã Stadium in Rio de Janeiro at night. The stadium is brilliantly lit by powerful floodlights, creating a golden glow against a deep indigo evening sky. The architectural curves are prominent. The image is vivid and high-contrast, fitting a professional sports broadcast aesthetic with deep blues and intense greens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByoWyNLouE_xuMljkp7CEII29MuNtS1WdF42t70C-OHYOvfiiBKRrya4Odl7a7g4HCPRJ9QsLeZJ5oNYSoHmTFavmexodRZoLcfKZxtDPpVPDpRB9HM3NHdIUcKaYODxtRdliLsgpRgh8lJP5yNKvfyo0abR-0hBtdt5AmM-o-k76j8znEvTeUeAgn8QT150mv4Pu0IOPU5e0DethMG78uHpF65fB3vki9LDO44fpf8NQLDJCQ5w-mdxdV83w6M7-foFLH4_kIPynF"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-300"></div>
+<div class="absolute top-6 left-6">
+<h5 class="text-headline-md font-headline-md text-white uppercase tracking-widest bg-primary-container/80 backdrop-blur-md px-4 py-2">МАРАКАНА</h5>
+</div>
+<div class="absolute bottom-6 left-6 right-6">
+<p class="text-white font-label-bold text-label-bold uppercase drop-shadow-md">Рио-де-Жанейро, Бразилия | Вместимость: 78,838</p>
+</div>
+</div>
+<div class="relative group h-[400px] border-2 border-[#2C3E50] overflow-hidden">
+<img alt="Wembley" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="An iconic view of Wembley Stadium in London with its famous arch illuminated in bright white light against a moody, dramatic sky. The pitch is pristine emerald green, reflecting the stadium lights. The overall mood is epic and historic, captured with professional sports photography techniques including sharp focus and high dynamic range." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA26veW2ftMTRIPlyNvj89T1w1ue2CGkG_2JA-95fMM17uv-RvKf7Rdtg8hZ5SlM9EhZEUQJZqdcSQzisUFR6RCzvbeELDmjLQRDvaKfIqB7nCVSAuLlc31FgZtfynTI6ZU4hM_bfnX4fM9NIM673KbEtzyR4hBdGn1_1cjD0jA_32VYKrKO2LNzfMuSU0aDvQ9kOunuRBwEObmS8DheVuI0EOLZw9yWCtSPyYqRBySS9uD1HxSheVcPTI0vjdcZw07sn0M-DwPSjGg"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors duration-300"></div>
+<div class="absolute top-6 left-6">
+<h5 class="text-headline-md font-headline-md text-white uppercase tracking-widest bg-primary-container/80 backdrop-blur-md px-4 py-2">УЭМБЛИ</h5>
+</div>
+<div class="absolute bottom-6 left-6 right-6">
+<p class="text-white font-label-bold text-label-bold uppercase drop-shadow-md">Лондон, Англия | Вместимость: 90,000</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t-2 border-[#2C3E50] bg-[#1B263B] mt-auto py-8 px-6 flex flex-col items-center gap-4 flat">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#2ECC71] text-lg" data-icon="sports_soccer">sports_soccer</span>
+<span class="text-lg font-bold text-[#2ECC71] font-['Lexend'] uppercase tracking-widest">FOOTBALL PRO</span>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-4">
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">О нас</a>
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Контакты</a>
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Конфиденциальность</a>
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Реклама</a>
+</div>
+<p class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 text-center">© 2026 FOOTBALL PRO. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</p>
+</footer>
+</body></html>

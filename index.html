@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#90db00",
+                        "surface-bright": "#37393a",
+                        "surface-container": "#1e2020",
+                        "background": "#121414",
+                        "tertiary-fixed": "#d7e2ff",
+                        "on-background": "#e2e2e2",
+                        "surface-container-lowest": "#0c0f0f",
+                        "surface": "#121414",
+                        "surface-container-high": "#282a2b",
+                        "surface-container-highest": "#333535",
+                        "on-tertiary-fixed": "#101b30",
+                        "on-tertiary-fixed-variant": "#3c475d",
+                        "on-secondary-fixed-variant": "#314f00",
+                        "on-primary-fixed-variant": "#005228",
+                        "on-tertiary-container": "#3a455c",
+                        "on-surface-variant": "#bbcbbb",
+                        "primary-container": "#2ecc71",
+                        "on-primary": "#003919",
+                        "surface-dim": "#121414",
+                        "secondary-fixed": "#a5fa00",
+                        "primary-fixed": "#6bfe9c",
+                        "surface-tint": "#4ae183",
+                        "surface-variant": "#333535",
+                        "surface-container-low": "#1a1c1c",
+                        "tertiary-fixed-dim": "#bbc6e2",
+                        "on-secondary-fixed": "#112000",
+                        "inverse-surface": "#e2e2e2",
+                        "tertiary": "#c3ceea",
+                        "secondary": "#ffffff",
+                        "on-error": "#690005",
+                        "primary-fixed-dim": "#4ae183",
+                        "on-secondary": "#203600",
+                        "on-tertiary": "#263046",
+                        "on-primary-fixed": "#00210c",
+                        "outline-variant": "#3d4a3e",
+                        "outline": "#869486",
+                        "on-secondary-container": "#476f00",
+                        "on-surface": "#e2e2e2",
+                        "inverse-on-surface": "#2f3131",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-container": "#005027",
+                        "inverse-primary": "#006d37",
+                        "tertiary-container": "#a8b3ce",
+                        "secondary-container": "#a5fa00",
+                        "primary": "#54e98a",
+                        "error": "#ffb4ab"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "xs": "8px",
+                        "md": "24px",
+                        "lg": "40px",
+                        "sm": "16px",
+                        "container-max": "1280px",
+                        "base": "4px",
+                        "gutter": "20px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Lexend"],
+                        "body-md": ["Lexend"],
+                        "label-bold": ["Lexend"],
+                        "headline-xl": ["Lexend"],
+                        "stats-number": ["Lexend"],
+                        "headline-md": ["Lexend"],
+                        "body-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-xl": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "stats-number": ["32px", {"lineHeight": "1", "fontWeight": "800"}],
+                        "headline-md": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .grass-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(46, 204, 113, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .diagonal-bg {
+            background: repeating-linear-gradient(45deg, rgba(46, 204, 113, 0.03) 0, rgba(46, 204, 113, 0.03) 10px, transparent 10px, transparent 20px);
+        }
+        .clip-slant {
+            clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#1B263B] text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#1B263B] dark:bg-[#1B263B] border-b-2 border-[#2C3E50] flat no shadows">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#2ECC71]" data-icon="sports_soccer">sports_soccer</span>
+<h1 class="text-2xl font-black italic text-[#2ECC71] dark:text-[#2ECC71] font-['Lexend'] uppercase tracking-tighter">FOOTBALL PRO</h1>
+</div>
+<nav class="hidden md:flex gap-8 items-center h-full">
+<a class="text-[#2ECC71] border-b-2 border-[#2ECC71] font-['Lexend'] uppercase tracking-tighter h-full flex items-center px-2" href="#">Главная</a>
+<a class="text-slate-300 hover:text-[#2ECC71] transition-colors font-['Lexend'] uppercase tracking-tighter" href="./in4.html">Игроки</a>
+<a class="text-slate-300 hover:text-[#2ECC71] transition-colors font-['Lexend'] uppercase tracking-tighter" href="./in3.html">Лиги</a>
+<a class="text-slate-300 hover:text-[#2ECC71] transition-colors font-['Lexend'] uppercase tracking-tighter" href="./in2.html">История</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-slate-300 hover:text-[#2ECC71] transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-slate-300 hover:text-[#2ECC71] transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Sidebar (NavigationDrawer) -->
+<aside class="fixed left-0 top-16 h-[calc(100vh-64px)] z-40 hidden lg:flex flex-col bg-[#1B263B] w-64 border-r-2 border-[#2C3E50] flat">
+<div class="p-6">
+<h2 class="text-xl font-black text-[#2ECC71] font-['Lexend'] uppercase mb-8">МЕНЮ</h2>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 p-4 bg-[#253147] text-[#2ECC71] border-l-4 border-[#2ECC71] font-['Lexend'] font-bold uppercase transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span>Главная</span>
+</a>
+<a class="flex items-center gap-4 p-4 text-slate-400 hover:bg-[#253147] hover:text-white font-['Lexend'] font-bold uppercase transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span>Игроки</span>
+</a>
+<a class="flex items-center gap-4 p-4 text-slate-400 hover:bg-[#253147] hover:text-white font-['Lexend'] font-bold uppercase transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="emoji_events">emoji_events</span>
+<span>Лиги</span>
+</a>
+<a class="flex items-center gap-4 p-4 text-slate-400 hover:bg-[#253147] hover:text-white font-['Lexend'] font-bold uppercase transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span>История</span>
+</a>
+</nav>
+</div>
+<div class="mt-auto p-6 border-t-2 border-[#2C3E50]">
+<div class="bg-[#253147] p-4 rounded-lg border border-[#2C3E50]">
+<p class="text-xs text-slate-400 mb-2 font-['Lexend']">ПОДПИСКА PRO</p>
+<p class="text-sm text-white font-bold mb-3 font-['Lexend']">Доступ к аналитике</p>
+<button class="w-full bg-[#2ECC71] text-[#1B263B] font-bold py-2 rounded-sm text-sm uppercase hover:brightness-110 transition-all">Узнать больше</button>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="lg:ml-64 pt-16 min-h-screen flex flex-col grass-pattern">
+<!-- Hero Section -->
+<section class="relative h-[707px] w-full overflow-hidden flex items-center">
+<div class="absolute inset-0 bg-[#1B263B]/60 z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A high-energy, cinematic shot of a massive professional football stadium at night under bright stadium lights. The lush green grass pitch is perfectly manicured with sharp white markings. In the background, a cheering crowd is blurred into a bokeh effect of lights and movement. The atmosphere is electric, filled with intense energy and high-contrast dramatic shadows, reflecting a premium sports media aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWeq7qew_XRsEsnJMHSs6j1OSR7nI6hxYwRrxyLOBz81RCou4HK8zM3pZH6MgSCa682eK2-fvQiIyNkdLuGVr1oCkJtUZNzYegInJ5861DSRgXlzoZx61wGfXFyF3waHnHHRmuqvFbGSpeeEYR9ZNsCRHKMw20TXhN-0CsfsP_YLG2Iq3SMu5qI0XaVm9MO9YJ01IIcsCpBeMtkISok4cNnOhftoBS5BwUFRQV8uLQESM2Eh23I6PfUFkUbQkCFm0Jhc0DE7PnqEHH"/>
+<div class="relative z-20 container mx-auto px-6">
+<div class="max-w-4xl">
+<div class="inline-block bg-[#2ECC71] text-[#1B263B] px-4 py-1 mb-6 font-black uppercase tracking-tighter clip-slant">
+                        ПРЯМО СЕЙЧАС
+                    </div>
+<h2 class="font-display-lg text-display-lg text-white mb-8 uppercase leading-tight italic">
+                        ВЕСЬ ФУТБОЛ <br/> <span class="text-[#2ECC71]">В ОДНОМ МЕСТЕ</span>
+</h2>
+<div class="flex flex-wrap gap-4">
+<button class="bg-[#2ECC71] text-[#1B263B] px-8 py-4 font-headline-md text-headline-md uppercase border-b-4 border-[#1A9C53] hover:translate-y-1 hover:border-b-0 transition-all">
+                            СМОТРЕТЬ МАТЧИ
+                        </button>
+<button class="bg-transparent border-2 border-white text-white px-8 py-4 font-headline-md text-headline-md uppercase hover:bg-white hover:text-[#1B263B] transition-all">
+                            РАСПИСАНИЕ
+                        </button>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 right-0 w-1/3 h-full diagonal-bg pointer-events-none opacity-20"></div>
+</section>
+<!-- Bento Layout: News & Match of the Day -->
+<section class="container mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Match of the Day (33%) -->
+<div class="lg:col-span-5 flex flex-col h-full">
+<div class="flex items-center gap-3 mb-6">
+<span class="w-3 h-3 bg-[#2ECC71] animate-pulse rounded-full"></span>
+<h3 class="font-headline-md text-headline-md uppercase text-white">Матч дня</h3>
+</div>
+<div class="bg-[#253147] border-2 border-[#2C3E50] p-8 flex flex-col items-center justify-between flex-grow relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4">
+<span class="bg-[#2ECC71] text-[#1B263B] text-[10px] font-black px-2 py-0.5 rounded-full uppercase">LIVE</span>
+</div>
+<div class="flex justify-between items-center w-full mb-12 relative z-10">
+<div class="flex flex-col items-center text-center w-1/3">
+<div class="w-24 h-24 mb-4 flex items-center justify-center p-2">
+<img class="w-full h-full object-contain" data-alt="Official logo of a professional football club with a shield crest design, featuring classic minimalist iconography. The colors are bold blue and white, set against a dark architectural background in a professional sports marketing style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiFQHq3ImIWQePA9ab64ir7HKqqASxCS3tL-NUOMoeJr7dZObkJZoZ8HjyG4yM9sGBHYkfh1JL2y55B-k1GGQ6Vx8mMsQIWWew24FWcySBX3fZXm5oDtyUMfVgp-tpJkmJJaqxIGJ-q7rfG_FX4RjR_hd-ztrOe6d_7-a2Dik8tfXnV_UL9zskLygaEalI-GEnUA9rykDox6nbSdFmadXF3bsjq7nUH6dNb5BirPUMQZqWD1kwESYcMzFneVFtRAIGMcoji4-XUu0B"/>
+</div>
+<span class="font-label-bold text-label-bold text-white uppercase">Ман Сити</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-stats-number text-stats-number text-white mb-2">2 - 1</span>
+<span class="font-label-bold text-label-bold text-slate-400">74'</span>
+</div>
+<div class="flex flex-col items-center text-center w-1/3">
+<div class="w-24 h-24 mb-4 flex items-center justify-center p-2">
+<img class="w-full h-full object-contain" data-alt="Official logo of a rival professional football club with a circular crest design, featuring a classic red and gold color palette. The aesthetic is sharp, high-contrast, and dynamic, suitable for a broadcast scoreboard graphics package." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkbqjzJngE-MNtwxnGGrd92W9FQ-ni3xSamyK6JX3gLX8DZ7w18Pd1yt0MOzMXYVrzXejrYqDPdWcQYPM3QDMMH7xcON86__4FYWRRzy2xtdIGVZ9tGqwX_hrwtSBpQZ6GA3btqXcudt79icPLD3Xq9FK-BBistJJLLdKaWFAt8kWifToiRXJxnw_8MOyFiHzjLdGrw9465A8YJN4JzUHhoqCzAe9F6R2nlNXedr6iq3187oWMGjNk8Tl8hzyaea3sGuuZHxPLBeK_"/>
+</div>
+<span class="font-label-bold text-label-bold text-white uppercase">Ливерпуль</span>
+</div>
+</div>
+<div class="w-full space-y-4 relative z-10">
+<div class="bg-[#1B263B] p-4 border border-[#2C3E50]">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs text-slate-400 uppercase">Владение мячом</span>
+</div>
+<div class="h-2 w-full bg-[#333535] flex">
+<div class="h-full bg-[#2ECC71]" style="width: 58%"></div>
+<div class="h-full bg-secondary-fixed-dim" style="width: 42%"></div>
+</div>
+</div>
+<button class="w-full bg-[#2ECC71] text-[#1B263B] py-4 font-headline-md text-headline-md uppercase hover:bg-white transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="play_circle">play_circle</span>
+                            Смотреть трансляцию
+                        </button>
+</div>
+</div>
+</div>
+<!-- Latest News (67%) -->
+<div class="lg:col-span-7">
+<h3 class="font-headline-md text-headline-md uppercase text-white mb-6">Последние Новости</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Big News Card -->
+<div class="md:col-span-2 bg-[#253147] border-2 border-[#2C3E50] group cursor-pointer overflow-hidden">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A focused close-up of a professional footballer’s boots as they strike a soccer ball on a rain-slicked grass pitch at night. Water droplets are captured in mid-air, illuminated by the bright stadium floodlights. The lighting is dramatic and moody, emphasizing the high-contrast professional sport photography style with deep blues and vivid greens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALDF8jpX4N0sR3rjw5T8a6q_5tI-NDG0Bkq_oEqlfd2vAtAjxUQnPZMTtzr-WHuVh8RiXxPXqpmd9bl0bqhW3KnbHPn65ethwLAO0NEKDujiQewFoHXjTNViqfFEixcJscKEyJ0YceQLkspDC5Mv1IuzKCSd1ET3L40Bt66DJ7tlTxkFRqHxyUfDgu-SRNyNPegy3DZdtXDU2wUG9rc8edJbGU7u4zJhLEKLvt-YE5VVnwOmzAxRykRyxxffMLj3S_xdJslNF72NoL"/>
+<div class="absolute top-4 left-4 bg-primary-container text-on-primary-container font-black px-3 py-1 uppercase text-xs">ТРАНСФЕРЫ</div>
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-headline-md text-white group-hover:text-[#2ECC71] transition-colors mb-4 uppercase">Мбаппе официально переходит в Реал Мадрид: детали мега-сделки</h4>
+<p class="text-slate-400 font-body-md line-clamp-2">Звездный нападающий согласовал условия пятилетнего контракта с королевским клубом. Узнайте все подробности самой ожидаемой сделки десятилетия...</p>
+</div>
+</div>
+<!-- Small News Card 1 -->
+<div class="bg-[#253147] border-2 border-[#2C3E50] group cursor-pointer p-6 hover:border-[#2ECC71] transition-colors">
+<span class="text-[#2ECC71] text-xs font-black uppercase mb-2 block">ЛИГА ЧЕМПИОНОВ</span>
+<h4 class="font-label-bold text-label-bold text-white uppercase leading-tight mb-4">Жеребьевка 1/4 финала: суперкомпьютер предсказал победителя турнира</h4>
+<div class="flex justify-between items-center text-xs text-slate-500 uppercase">
+<span>15 мин назад</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Small News Card 2 -->
+<div class="bg-[#253147] border-2 border-[#2C3E50] group cursor-pointer p-6 hover:border-[#2ECC71] transition-colors">
+<span class="text-[#2ECC71] text-xs font-black uppercase mb-2 block">АНАЛИТИКА</span>
+<h4 class="font-label-bold text-label-bold text-white uppercase leading-tight mb-4">Почему тактика прессинга Клоппа перестала работать в последних турах?</h4>
+<div class="flex justify-between items-center text-xs text-slate-500 uppercase">
+<span>1 час назад</span>
+<span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Popular Sections -->
+<section class="container mx-auto px-6 py-20">
+<h3 class="font-headline-md text-headline-md uppercase text-white mb-10 text-center">Популярные разделы</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Players -->
+<a class="relative group h-80 overflow-hidden border-2 border-[#2C3E50]" href="#">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A portrait of a group of diverse professional soccer players in training gear, standing on a pitch during golden hour. The sunlight creates a warm glow around them, highlighting their athletic form. The image uses a high-contrast cinematic style with deep blues in the shadows and vibrant green grass, evoking a sense of team unity and elite professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO6D8QlSEiVCb5aFN4LtpD8HYoYm8Zpr5WOFvreCpHjduy71tgsF8Q9LNAc_UFPUNrZSDdsV-KTaTGz4fnKgJCLuQuD4piMGVBOKGXHP0fUiUom-X7DquP0yP72SUUqKJNrC6Y3Gw3grWdlPw6HHXfHmmUxEZOvxBRymObb9dLHrPh8R-7zXHHcOTv77y-2Lu7-f3Vu6YFVY0oxCjbg8f-TWaVAPFLPB6A3OfN5tZpxyJnG8VrGfTdba9a4tfRkwJh6yXA8W8Coin4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B263B] to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="material-symbols-outlined text-4xl text-[#2ECC71] mb-4" data-icon="groups">groups</span>
+<h4 class="text-white font-headline-xl text-headline-xl uppercase italic">Игроки</h4>
+<div class="w-12 h-1 bg-[#2ECC71] mt-2 transition-all group-hover:w-full"></div>
+</div>
+</a>
+<!-- Leagues -->
+<a class="relative group h-80 overflow-hidden border-2 border-[#2C3E50]" href="#">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A close-up shot of a gleaming gold championship trophy standing on a pedestal at the center of a football field. The background shows the massive stadium architecture under a twilight sky. The lighting focuses on the reflective surface of the trophy, using high-contrast lighting and a dark, moody color palette of deep blues and vibrant greens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAjwPFHDadrFyaqBMU1g-4tcdvZtDoEls_4B2G5W0zD6QSukr-LPBCl3ZBcyY0w-g1jyqlOifxkD88RlpxjEF4POt7NqNYTpjZkEQuo8Z_fDEgIY7G9TTXiFI69QATGdXJMnyL8-oeQODTDwEf3xppfwRjGOMasrA8dNCEj9OIQjGrQHAHQBhg8OxbWIBH_JxVCeGF9Kao-dFTl844E_zg7NHkRBeEyD_B_99G65pz60pQAFdcJJMR1lG_08-zXm-0f-b8WYPni_XL"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B263B] to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="material-symbols-outlined text-4xl text-[#2ECC71] mb-4" data-icon="emoji_events">emoji_events</span>
+<h4 class="text-white font-headline-xl text-headline-xl uppercase italic">Лиги</h4>
+<div class="w-12 h-1 bg-[#2ECC71] mt-2 transition-all group-hover:w-full"></div>
+</div>
+</a>
+<!-- History -->
+<a class="relative group h-80 overflow-hidden border-2 border-[#2C3E50]" href="#">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An artistic composition featuring a vintage leather football and old sports memorabilia in a modern, moody gallery setting. The lighting is dramatic, spotlighting the texture of the aged leather against a dark, tech-oriented backdrop. The color palette is composed of deep blues, charcoal, and sharp green accents, blending sports heritage with a contemporary high-end aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZyv3Q0nhxYqV9IMouhXeicF5REjp6ODjMZZra2yAfPBEwy0UkqYzmtpvcDfSICOBdxxaNBdqCT5mEoMZJM2FojAZQ5Hv0Td64xH-KgBoRgOGmnnC7sEVQwUbMlFURtgJdv8-Wjlg_iwRdxjoAEpRIRRAsglP7s3JAO2cxQCFNct9Cd7iD9H71fL3-1_-TI_UhmXgx8SpcG3GjcEbcyTTZvNhYVzKR1NLTUworVCFhsp8as9bqVT1fajbXhJ1xLMbRZ_VL5A_MKhbI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1B263B] to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="material-symbols-outlined text-4xl text-[#2ECC71] mb-4" data-icon="history_edu">history_edu</span>
+<h4 class="text-white font-headline-xl text-headline-xl uppercase italic">История</h4>
+<div class="w-12 h-1 bg-[#2ECC71] mt-2 transition-all group-hover:w-full"></div>
+</div>
+</a>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="bg-[#253147] py-20 relative overflow-hidden border-y-2 border-[#2C3E50]">
+<div class="absolute right-0 top-0 w-1/2 h-full diagonal-bg opacity-10"></div>
+<div class="container mx-auto px-6 text-center relative z-10">
+<h3 class="font-headline-xl text-headline-xl text-white mb-6 uppercase italic">БУДЬ В КУРСЕ ВСЕХ СОБЫТИЙ</h3>
+<p class="text-slate-400 max-w-2xl mx-auto mb-10 font-body-lg">Подписывайтесь на нашу рассылку и получайте эксклюзивные интервью, тактический разбор и главные трансферные слухи прямо на почту.</p>
+<form class="max-w-md mx-auto flex gap-0">
+<input class="flex-grow bg-[#1B263B] border-2 border-[#2C3E50] border-r-0 text-white p-4 focus:outline-none focus:border-[#2ECC71] font-['Lexend'] uppercase placeholder:text-slate-600" placeholder="ВАША ПОЧТА" type="email"/>
+<button class="bg-[#2ECC71] text-[#1B263B] px-8 py-4 font-label-bold uppercase border-2 border-[#2ECC71] hover:bg-white hover:border-white transition-all">
+                        ОТПРАВИТЬ
+                    </button>
+</form>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full border-t-2 mt-auto border-[#2C3E50] bg-[#1B263B] w-full py-8 px-6 flex flex-col items-center gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#2ECC71] text-2xl" data-icon="sports_soccer">sports_soccer</span>
+<span class="text-lg font-bold text-[#2ECC71] font-['Lexend'] uppercase tracking-widest">FOOTBALL PRO</span>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-4">
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-all opacity-80 hover:opacity-100" href="#">О нас</a>
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-all opacity-80 hover:opacity-100" href="#">Контакты</a>
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-all opacity-80 hover:opacity-100" href="#">Конфиденциальность</a>
+<a class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-500 hover:text-white transition-all opacity-80 hover:opacity-100" href="#">Реклама</a>
+</div>
+<p class="font-['Lexend'] text-xs uppercase tracking-widest text-slate-600">© 2026 FOOTBALL PRO. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</p>
+</footer>
+</main>
+<!-- Contextual FAB (Hidden by default, shown on home/dashboard as per mandate) -->
+<button class="fixed bottom-8 right-8 z-50 w-16 h-16 bg-[#2ECC71] text-[#1B263B] rounded-full flex items-center justify-center shadow-2xl active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="sports_and_outdoors">sports_and_outdoors</span>
+</button>
+</body></html>
